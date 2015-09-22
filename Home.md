@@ -1,6 +1,6 @@
 #File Visualizer Wiki
 
-I have decided to put the development on this application on hiatus. Overall I feel like this set of tools was not ideal for my project. I have decided to use C#/WPF/XInput for a similar project which I will post to my GitHub shortly. 
+I have decided to put the development of this application on hold. Overall, I feel like this set of tools was not ideal for my project. I have decided to use C#/WPF/XInput for a similar project which I will post to my GitHub shortly.
 
 This project was a great experience in that I learned a lot about node.js, html and css. Along the way I also briefly used Express.js and Angular.js. I thought nw.js was a great tool for building cross-platform desktop apps using html/css/angular.js. When I think of another (non-xbox-controller-using) app I want to do, I'll probably do it in nw.js so I can get some more practice with it. 
 
